@@ -49,4 +49,4 @@ src/
 - Store amounts as integer minor units and never return password hashes.
 - Keep database credentials and session secrets on the server.
 
-The project requirements and UI design notes live in `../Agents/`.
+The architecture, API, database, product, and UI design documents live in [`Agents/`](./Agents/README.md). Current Next.js architecture documents take precedence over the retained legacy Express drafts.
